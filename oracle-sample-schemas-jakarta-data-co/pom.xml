@@ -5,7 +5,7 @@
   <parent>
     <groupId>io.github.jinahya</groupId>
     <artifactId>oracle-sample-schemas-jakarta-data</artifactId>
-    <version>0.6.12</version>
+    <version>0.6.13-SNAPSHOT</version>
   </parent>
 
   <artifactId>oracle-sample-schemas-jakarta-data-co</artifactId>
