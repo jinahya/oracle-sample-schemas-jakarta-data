@@ -6,8 +6,8 @@ import jakarta.data.repository.CrudRepository;
 import jakarta.data.repository.Repository;
 
 /**
- * A repository for {@link FweekPscatSalesMv}, the {@code FWEEK_PSCAT_SALES_MV} materialized view of the
- * {@code SH} schema.
+ * A repository for {@link FweekPscatSalesMv}, the {@code FWEEK_PSCAT_SALES_MV} materialized view of
+ * the {@code SH} schema.
  */
 @Repository
 public interface FweekPscatSalesMvRepository

@@ -5,8 +5,8 @@ import jakarta.data.repository.CrudRepository;
 import jakarta.data.repository.Repository;
 
 /**
- * A repository for {@link SupplementaryDemographics}, the {@code SUPPLEMENTARY_DEMOGRAPHICS} table of the
- * {@code SH} schema.
+ * A repository for {@link SupplementaryDemographics}, the {@code SUPPLEMENTARY_DEMOGRAPHICS} table
+ * of the {@code SH} schema.
  */
 @Repository
 public interface SupplementaryDemographicsRepository

@@ -10,17 +10,18 @@ import org.jboss.weld.injection.spi.ResourceReferenceFactory;
 import org.jboss.weld.injection.spi.helpers.SimpleResourceReference;
 
 /**
- * Fills a {@link PersistenceUnit @PersistenceUnit} field, which an application server fills and Weld SE does not,
- * with the {@link EntityManagerFactory} bean the container produces.
+ * Fills a {@link PersistenceUnit @PersistenceUnit} field, which an application server fills and
+ * Weld SE does not, with the {@link EntityManagerFactory} bean the container produces.
  * <p>
- * The generated {@code <Repository>_} class takes its factory from such a field, which is resource injection: a CDI
- * producer never reaches it, and without this service the field stays {@code null}. Weld loads this class, as an
- * additional {@code org.jboss.weld.bootstrap.api.Service}, from
- * {@code META-INF/services/org.jboss.weld.bootstrap.api.Service}, so every container a test starts with
- * {@code @EnableAutoWeld} has it.
+ * The generated {@code <Repository>_} class takes its factory from such a field, which is resource
+ * injection: a CDI producer never reaches it, and without this service the field stays
+ * {@code null}. Weld loads this class, as an additional
+ * {@code org.jboss.weld.bootstrap.api.Service}, from
+ * {@code META-INF/services/org.jboss.weld.bootstrap.api.Service}, so every container a test starts
+ * with {@code @EnableAutoWeld} has it.
  * <p>
- * The unit name of the injection point is ignored: each test container holds exactly one factory, the one its base
- * class produces.
+ * The unit name of the injection point is ignored: each test container holds exactly one factory,
+ * the one its base class produces.
  */
 public class __WeldJpaInjectionServices
         implements JpaInjectionServices {

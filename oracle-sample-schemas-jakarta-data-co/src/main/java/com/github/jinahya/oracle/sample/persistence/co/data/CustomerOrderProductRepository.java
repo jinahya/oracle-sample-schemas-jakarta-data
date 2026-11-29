@@ -5,7 +5,8 @@ import jakarta.data.repository.CrudRepository;
 import jakarta.data.repository.Repository;
 
 /**
- * A repository for {@link CustomerOrderProduct}, the {@code CUSTOMER_ORDER_PRODUCTS} view of the {@code CO} schema.
+ * A repository for {@link CustomerOrderProduct}, the {@code CUSTOMER_ORDER_PRODUCTS} view of the
+ * {@code CO} schema.
  */
 @Repository
 public interface CustomerOrderProductRepository

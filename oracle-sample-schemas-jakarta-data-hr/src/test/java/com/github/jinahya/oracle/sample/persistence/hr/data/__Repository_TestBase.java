@@ -11,9 +11,9 @@ import java.lang.reflect.InvocationTargetException;
 import java.util.Objects;
 
 /**
- * The root of the repository tests, in a CDI container, Weld SE, as the generated repositories run in an application
- * server: the container creates the {@code <Repository>_} class through its {@code @Inject} constructor, and the
- * class opens its own session.
+ * The root of the repository tests, in a CDI container, Weld SE, as the generated repositories run
+ * in an application server: the container creates the {@code <Repository>_} class through its
+ * {@code @Inject} constructor, and the class opens its own session.
  * <p>
  * A concrete test adds the generated class and names its types:
  * <pre>{@code
@@ -26,19 +26,21 @@ import java.util.Objects;
  *     }
  * }
  * }</pre>
- * The unit base it extends adds, with an {@link AddBeanClasses @AddBeanClasses} of its own, the producer of the
- * factory, which the generated class takes from a {@link PersistenceUnit @PersistenceUnit} field;
- * {@link __WeldJpaInjectionServices} fills that field.
+ * The unit base it extends adds, with an {@link AddBeanClasses @AddBeanClasses} of its own, the
+ * producer of the factory, which the generated class takes from a
+ * {@link PersistenceUnit @PersistenceUnit} field; {@link __WeldJpaInjectionServices} fills that
+ * field.
  * <p>
- * The repository is not injected as an {@code R} field: an injection point whose type is a type variable is a
- * definition error (WELD-001407), even when the subclass binds it. The base injects an {@link Instance} instead and
- * selects the {@link #repositoryClass} from it, once per test.
+ * The repository is not injected as an {@code R} field: an injection point whose type is a type
+ * variable is a definition error (WELD-001407), even when the subclass binds it. The base injects
+ * an {@link Instance} instead and selects the {@link #repositoryClass} from it, once per test.
  * <p>
- * One container per test method, the default of {@link EnableAutoWeld @EnableAutoWeld}: each test has its own
- * factory, and so, on {@code hr-test}, an empty schema of its own. The repository is a {@code @Dependent} bean of
- * the test instance, with its own {@link StatelessSession}, closed when the container shuts down. A stateless session
- * has no persistence context: each repository call goes to the database, an entity it returns is detached, and a write
- * needs a transaction of the session's own ({@code session(getRepositoryInstance()).inTransaction(s -> ...)}).
+ * One container per test method, the default of {@link EnableAutoWeld @EnableAutoWeld}: each test
+ * has its own factory, and so, on {@code hr-test}, an empty schema of its own. The repository is a
+ * {@code @Dependent} bean of the test instance, with its own {@link StatelessSession}, closed when
+ * the container shuts down. A stateless session has no persistence context: each repository call
+ * goes to the database, an entity it returns is detached, and a write needs a transaction of the
+ * session's own ({@code session(getRepositoryInstance()).inTransaction(s -> ...)}).
  *
  * @param <R> the type of the repository under test.
  * @param <T> the type of the entity of the repository.
@@ -50,8 +52,8 @@ import java.util.Objects;
 abstract class __Repository_TestBase<R extends _Repository<T, K>, T, K> {
 
     /**
-     * Returns the session the specified repository opened, through the {@code public session()} accessor every
-     * generated {@code <Repository>_} class has.
+     * Returns the session the specified repository opened, through the {@code public session()}
+     * accessor every generated {@code <Repository>_} class has.
      *
      * @param repository the repository, an instance of a generated {@code <Repository>_} class.
      * @return the session of the repository.
@@ -86,7 +88,8 @@ abstract class __Repository_TestBase<R extends _Repository<T, K>, T, K> {
     // -----------------------------------------------------------------------------------------------------------------
 
     /**
-     * Returns the repository under test, a bean the container creates on the first call of the current test.
+     * Returns the repository under test, a bean the container creates on the first call of the
+     * current test.
      *
      * @return the repository under test.
      */

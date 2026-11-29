@@ -9,9 +9,11 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(FweekPscatSalesMvRepository_.class)
 class FweekPscatSalesMvRepository_Test
-        extends _Repository_Test<FweekPscatSalesMvRepository, FweekPscatSalesMv, FweekPscatSalesMvId> {
+        extends
+        _Repository_Test<FweekPscatSalesMvRepository, FweekPscatSalesMv, FweekPscatSalesMvId> {
 
     FweekPscatSalesMvRepository_Test() {
-        super(FweekPscatSalesMvRepository.class, FweekPscatSalesMv.class, FweekPscatSalesMvId.class);
+        super(FweekPscatSalesMvRepository.class, FweekPscatSalesMv.class,
+              FweekPscatSalesMvId.class);
     }
 }

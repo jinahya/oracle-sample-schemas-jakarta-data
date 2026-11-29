@@ -40,7 +40,8 @@
     <properties>
       <property name="jakarta.persistence.jdbc.driver" value="org.h2.Driver"/>
       <!-- the H2 upstream's in-memory unit runs on; https://github.com/eclipse-ee4j/eclipselink/issues/1393 -->
-      <property name="jakarta.persistence.jdbc.url" value="jdbc:h2:mem:;database_to_upper=false;MODE=LEGACY"/>
+      <property name="jakarta.persistence.jdbc.url"
+                value="jdbc:h2:mem:;database_to_upper=false;MODE=LEGACY"/>
       <property name="jakarta.persistence.jdbc.user" value="sa"/>
       <property name="jakarta.persistence.jdbc.password" value="password"/>
       <property name="hibernate.format_sql" value="true"/>
@@ -73,7 +74,8 @@
     <properties>
       <property name="jakarta.persistence.jdbc.driver" value="oracle.jdbc.driver.OracleDriver"/>
       <!-- the database of upstream's docker-compose.yml; see its _compose.sh -->
-      <property name="jakarta.persistence.jdbc.url" value="jdbc:oracle:thin:@//localhost:1521/freepdb1"/>
+      <property name="jakarta.persistence.jdbc.url"
+                value="jdbc:oracle:thin:@//localhost:1521/freepdb1"/>
       <!-- a DML-only user which owns no objects of its own; orm-it.xml names the schema -->
       <property name="jakarta.persistence.jdbc.user" value="dmlonly"/>
       <property name="jakarta.persistence.jdbc.password" value="Passw0rd!"/>

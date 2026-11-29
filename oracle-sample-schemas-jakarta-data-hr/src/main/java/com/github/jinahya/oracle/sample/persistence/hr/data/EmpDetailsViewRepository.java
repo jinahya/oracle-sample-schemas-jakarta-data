@@ -5,7 +5,8 @@ import jakarta.data.repository.CrudRepository;
 import jakarta.data.repository.Repository;
 
 /**
- * A repository for {@link EmpDetailsView}, the {@code EMP_DETAILS_VIEW} view of the {@code HR} schema.
+ * A repository for {@link EmpDetailsView}, the {@code EMP_DETAILS_VIEW} view of the {@code HR}
+ * schema.
  */
 @Repository
 public interface EmpDetailsViewRepository

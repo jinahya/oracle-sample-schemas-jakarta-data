@@ -8,9 +8,11 @@ import org.jboss.weld.junit5.auto.AddBeanClasses;
  */
 @AddBeanClasses(SupplementaryDemographicsRepository_.class)
 class SupplementaryDemographicsRepository_IT
-        extends _Repository_IT<SupplementaryDemographicsRepository, SupplementaryDemographics, Long> {
+        extends
+        _Repository_IT<SupplementaryDemographicsRepository, SupplementaryDemographics, Long> {
 
     SupplementaryDemographicsRepository_IT() {
-        super(SupplementaryDemographicsRepository.class, SupplementaryDemographics.class, Long.class);
+        super(SupplementaryDemographicsRepository.class, SupplementaryDemographics.class,
+              Long.class);
     }
 }

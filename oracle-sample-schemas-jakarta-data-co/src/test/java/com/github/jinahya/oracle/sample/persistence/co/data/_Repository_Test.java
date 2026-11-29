@@ -13,9 +13,9 @@ import org.junit.jupiter.api.Test;
 import static org.assertj.core.api.Assertions.assertThatCode;
 
 /**
- * The base of the unit tests of a repository, on the {@code co-test} unit: an in-memory H2, whose schema Hibernate
- * generates from the entities and drops again when the factory closes. The views of the schema are tables there, since
- * each is an entity.
+ * The base of the unit tests of a repository, on the {@code co-test} unit: an in-memory H2, whose
+ * schema Hibernate generates from the entities and drops again when the factory closes. The views
+ * of the schema are tables there, since each is an entity.
  * <p>
  * The database starts empty, so a test inserts what it queries.
  *
@@ -31,11 +31,12 @@ abstract class _Repository_Test<R extends _Repository<T, K>, T, K>
     static final String PERSISTENCE_UNIT_NAME = "co-test";
 
     /**
-     * Produces the factory of the {@code co-test} unit, and closes it when the container shuts down.
+     * Produces the factory of the {@code co-test} unit, and closes it when the container shuts
+     * down.
      * <p>
-     * The scope is {@link Singleton @Singleton}, a pseudo-scope, not {@code @ApplicationScoped}: a normal scope
-     * injects a client proxy, and the generated repository's {@code unwrap(SessionFactory.class)} on that proxy fails
-     * with a {@link ClassCastException}.
+     * The scope is {@link Singleton @Singleton}, a pseudo-scope, not {@code @ApplicationScoped}: a
+     * normal scope injects a client proxy, and the generated repository's
+     * {@code unwrap(SessionFactory.class)} on that proxy fails with a {@link ClassCastException}.
      */
     static class EntityManagerFactoryProducer {
 
@@ -63,8 +64,8 @@ abstract class _Repository_Test<R extends _Repository<T, K>, T, K>
     class FindAllTest {
 
         /**
-         * Runs the query against the schema Hibernate generated, with no data: only the SQL is checked, which
-         * {@code org.hibernate.SQL} logs.
+         * Runs the query against the schema Hibernate generated, with no data: only the SQL is
+         * checked, which {@code org.hibernate.SQL} logs.
          */
         @DisplayName("runs its SQL")
         @Test
